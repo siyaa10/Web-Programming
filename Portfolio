@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    background: #fafbff;
+    color: #2c2c34;
+  }
+
+  .container {
+    width: 900px;
+    margin: 0 auto;
+    padding: 40px 0;
+  }
+
+  header {
+    background: linear-gradient(135deg, #e6f0ff, #f2f7ff);
+    border-bottom: 1px solid #ddd;
+    padding: 50px 0;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 2.6em;
+    font-weight: 700;
+    color: #2f3d70;
+  }
+
+  header p {
+    color: #444;
+    margin-top: 12px;
+    font-size: 1.05em;
+  }
+
+  nav {
+    margin-top: 25px;
+  }
+
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #2f3d70;
+    font-weight: 600;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 4px;
+  }
+
+  nav a:hover {
+    color: #4a73d9;
+    border-bottom: 2px solid #4a73d9;
+  }
+
+  section {
+    margin-bottom: 70px;
+  }
+
+  h2 {
+    margin-bottom: 20px;
+    font-size: 1.9em;
+    color: #2f3d70;
+    border-left: 6px solid #a7bdf7;
+    padding-left: 10px;
+  }
+
+  #about p {
+    margin-bottom: 15px;
+    font-size: 1.05em;
+    color: #444;
+  }
+
+  .project {
+    margin-bottom: 25px;
+    background: #f9faff;
+    border: 1px solid #e0e6f6;
+    padding: 18px;
+    border-radius: 8px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(70, 90, 160, 0.15);
+    background: #f1f5ff;
+  }
+
+  .skills {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .skills li {
+    background: #e1e7fa;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.95em;
+    font-weight: 500;
+    color: #2c2c34;
+    transition: background 0.3s ease;
+  }
+
+  .skills li:hover {
+    background: #c7d5fa;
+  }
+
+  a {
+    color: #3059c9;
+    transition: color 0.3s ease;
+  }
+
+  a:hover {
+    color: #1a3fa3;
+  }
+
+  footer {
+    background: #f1f3fa;
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #ddd;
+    font-size: 0.9em;
+    color: #555;
+  }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Siya Varghese</h1>
+      <p>Frontend Developer | Web Designer</p>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m a frontend developer and Computer Science student with a strong interest 
+        in building clean, responsive, and user-friendly websites. My passion lies in 
+        combining creativity with technology to create meaningful digital experiences.  
+      </p>
+      <p>
+        I enjoy exploring modern tools and frameworks, 
+        and I’m always eager to learn new technologies that enhance my skills.  
+      </p>
+      <p>
+        Apart from coding, I love collaborating with peers on tech communities, 
+        organizing events, and sharing knowledge. My goal is to contribute to projects 
+        that make a difference while growing as a developer.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      
+      <div class="project">
+        <h3>Clean Portfolio</h3>
+        <p>A clean, minimalist portfolio built with HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <div class="project">
+        <h3>ConnectU</h3>
+        <p>
+          A student networking platform designed to <strong>connect peers, share resources, 
+          and collaborate</strong> on projects and events.  
+          Features include community join requests, event updates, and resource sharing.  
+        </p>
+        <p><strong>Tech Stack:</strong> HTML, CSS, JavaScript, Flask, SQLite</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Flask</li>
+        <li>SQL</li>
+        <li>Git</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:siyavarghesek10@gmail.com">siyavarghesek10@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/siyaa10" target="_blank">github.com/siyaa10</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/SiyaVarghese" target="_blank">linkedin.com/in/SiyaVarghese</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Siya Varghese. All rights reserved.</p>
+  </footer>
+
+  <script>
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const targetId = link.getAttribute('href');
+      document.querySelector(targetId).scrollIntoView({
+        behavior: 'smooth'
+      });
+    });
+  });
+  </script>
+</body>
+</html>
